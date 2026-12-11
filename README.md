@@ -1,5 +1,4 @@
 # Online Food Ordering System
-#### Video Demo: [INSERT YOUR YOUTUBE VIDEO URL HERE]
 #### Author: Rahmatullah Shirzad from Kabul, Afghanistan
 #### Description:
 
